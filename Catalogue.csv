@@ -1,0 +1,39 @@
+canonical_name,source_type,canonical_domain,aliases,classification_basis,review_status
+ANSA,Legacy Media,ansa.it,ANSA; Agenzia ANSA; www.ansa.it,Existing catalogue choice: traditional news agency,Keep existing choice
+Il Post,Digital Native,ilpost.it,Il Post; ilpost.it; www.ilpost.it,Existing catalogue choice: online-first publisher,Keep existing choice
+YouTube,Creator & Community,youtube.com,YouTube; youtube.com; youtu.be,Existing catalogue choice: platform hosting creators and communities,Keep existing choice; scope may need review
+ABC News,Legacy Media,abcnews.go.com,"ABC News - Breaking News, Latest News and Videos; ABC News; ABCNews",Established broadcaster/news publisher,Proposed - confirm category and domain with team; subdomain needs CN-1 check
+AP News,Legacy Media,apnews.com,AP News; Associated Press; AP,Established news agency,Proposed - confirm with team
+Al Jazeera,Legacy Media,aljazeera.com,Al Jazeera; Al Jazeera English,Established international broadcaster/news publisher,Proposed - confirm with team
+Axios,Digital Native,axios.com,Axios,Online-first publisher,Proposed - confirm with team
+BBC,Legacy Media,bbc.com,BBC; BBC News,Established public broadcaster/news publisher,Proposed - confirm with team; check whether BBC News subdomains normalize as expected
+Bloomberg,Legacy Media,bloomberg.com,Bloomberg.com; Bloomberg,Established financial news publisher,Proposed - confirm with team
+CBS News,Legacy Media,cbsnews.com,CBS News; CBS,Established broadcaster/news publisher,Proposed - confirm with team
+CNBC,Legacy Media,cnbc.com,CNBC,Established broadcaster/news publisher,Proposed - confirm with team
+CNN,Legacy Media,cnn.com,CNN,Established broadcaster/news publisher,Proposed - confirm with team
+CSIS,Institutional / Government,csis.org,CSIS | Center for Strategic and International Studies; CSIS; Center for Strategic and International Studies,Think tank/institution rather than a news publisher,Proposed new category - team approval needed
+Department of Transportation,Institutional / Government,transportation.gov,Department of Transportation (.gov); U.S. Department of Transportation; USDOT,Government department/source,Proposed new category - team approval needed
+Financial Times,Legacy Media,ft.com,Financial Times; FT,Established newspaper/news publisher,Proposed - confirm with team
+Fox News,Legacy Media,foxnews.com,Fox News,Established broadcaster/news publisher,Proposed - confirm with team
+Government Executive,Digital Native,govexec.com,Government Executive; GovExec,Specialist online news publisher,Proposed - confirm with team
+Los Angeles Times,Legacy Media,latimes.com,Los Angeles Times; LA Times; L.A. Times,Established newspaper/news publisher,Proposed - confirm with team
+Mother Jones,Legacy Media,motherjones.com,Mother Jones,Established magazine/news publisher,Proposed - confirm with team
+NBC News,Legacy Media,nbcnews.com,NBC News; NBC,Established broadcaster/news publisher,Proposed - confirm with team
+NPR,Legacy Media,npr.org,NPR; National Public Radio,Established public radio/news publisher,Proposed - confirm with team
+PBS,Legacy Media,pbs.org,PBS; Public Broadcasting Service,Established public broadcaster/news publisher,Proposed - confirm with team
+Politico,Digital Native,politico.com,Politico; POLITICO,Online-first political news publisher,Proposed - confirm with team
+ProPublica,Digital Native,propublica.org,ProPublica; Pro Publica,Online-first investigative newsroom,Proposed - confirm with team
+Reuters,Legacy Media,reuters.com,Reuters,Established international news agency,Proposed - confirm with team
+Semafor,Digital Native,semafor.com,Semafor,Online-first news publisher,Proposed - confirm with team
+The Atlantic,Legacy Media,theatlantic.com,The Atlantic; Atlantic,Established magazine/news publisher,Proposed - confirm with team
+The Conversation,Digital Native,theconversation.com,The Conversation,Online-first academic news/commentary publisher,Proposed - confirm with team
+The Guardian,Legacy Media,theguardian.com,The Guardian; Guardian,Established newspaper/news publisher,Proposed - confirm with team
+The Hill,Digital Native,thehill.com,The Hill,Digital-focused political news publisher,Proposed - confirm category with team
+International Institute for Strategic Studies,Institutional / Government,iiss.org,The International Institute for Strategic Studies; International Institute for Strategic Studies; IISS,Research institute rather than a news publisher,Proposed new category - team approval needed
+The New York Times,Legacy Media,nytimes.com,The New York Times; New York Times; NYT,Established newspaper/news publisher,Proposed - confirm with team
+The Washington Post,Legacy Media,washingtonpost.com,The Washington Post; Washington Post; WaPo,Established newspaper/news publisher,Proposed - confirm with team
+The White House,Institutional / Government,whitehouse.gov,The White House (.gov); The White House; White House,Government source,Proposed new category - team approval needed
+Verdict (Justia),Digital Native,verdict.justia.com,Verdict | Legal Analysis and Commentary from Justia; Verdict; Justia Verdict,"Online legal analysis/commentary site, not a conventional newsroom",Proposed category; check domain against CN-1 (subdomain may normalize to justia.com)
+Vox,Digital Native,vox.com,Vox,Online-first publisher,Proposed - confirm with team
+WBAL-TV,Legacy Media,wbal.com,WBAL-TV; WBAL; WBAL NewsRadio,Established local broadcaster/news publisher,Proposed - confirm with team
+The Wall Street Journal,Legacy Media,wsj.com,WSJ; The Wall Street Journal; Wall Street Journal,Established newspaper/news publisher,Proposed - confirm with team

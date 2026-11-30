@@ -1,0 +1,2 @@
+idna>=3.4,<4
+tldextract==5.3.0

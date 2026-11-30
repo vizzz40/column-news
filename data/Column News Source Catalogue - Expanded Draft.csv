@@ -1,34 +1,126 @@
-ANSA,Legacy Media,ansa.it,ANSA; Agenzia ANSA; www.ansa.it,Existing catalogue choice: traditional news agency,Keep existing choice
-Il Post,Digital Native,ilpost.it,Il Post; ilpost.it; www.ilpost.it,Existing catalogue choice: online-first publisher
-YouTube,Creator & Community,youtube.com,YouTube; youtube.com; youtu.be,Existing catalogue choice: platform hosting creators and communities
-ABC News,Legacy Media,abcnews.go.com,"ABC News - Breaking News, Latest News and Videos; ABC News; ABCNews",Established broadcaster/news publisher
-Al Jazeera,Legacy Media,aljazeera.com,Al Jazeera; Al Jazeera English,Established international broadcaster/news publisher
-Axios,Digital Native,axios.com,Axios,Online-first publisher
-BBC,Legacy Media,bbc.com,BBC; BBC News,Established public broadcaster/news publisher
-Bloomberg,Legacy Media,bloomberg.com,Bloomberg.com; Bloomberg,Established financial news publisher
-CBS News,Legacy Media,cbsnews.com,CBS News; CBS,Established broadcaster/news publisher
-CNBC,Legacy Media,cnbc.com,CNBC,Established broadcaster/news publisher
-CNN,Legacy Media,cnn.com,CNN,Established broadcaster/news publisher
-CSIS,Institutional / Government,csis.org,CSIS | Center for Strategic and International Studies; CSIS; Center for Strategic and International Studies,Think tank/institution rather than a news publisher
-Department of Transportation,Institutional / Government,transportation.gov,Department of Transportation (.gov); U.S. Department of Transportation; USDOT,Government department/source
-Financial Times,Legacy Media,ft.com,Financial Times; FT,Established newspaper/news publisher
-Fox News,Legacy Media,foxnews.com,Fox News,Established broadcaster/news publisher
-Government Executive,Digital Native,govexec.com,Government Executive; GovExec,Specialist online news publisher
-Los Angeles Times,Legacy Media,latimes.com,Los Angeles Times; LA Times; L.A. Times,Established newspaper/news publisher
-Mother Jones,Legacy Media,motherjones.com,Mother Jones,Established magazine/news publisher
-NBC News,Legacy Media,nbcnews.com,NBC News; NBC,Established broadcaster/news publisher
-NPR,Legacy Media,npr.org,NPR; National Public Radio,Established public radio/news publisher
-PBS,Legacy Media,pbs.org,PBS; Public Broadcasting Service,Established public broadcaster/news publisher
-Politico,Digital Native,politico.com,Politico; POLITICO,Online-first political news publisher
-ProPublica,Digital Native,propublica.org,ProPublica; Pro Publica,Online-first investigative newsroom
-Reuters,Legacy Media,reuters.com,Reuters,Established international news agency
-Semafor,Digital Native,semafor.com,Semafor,Online-first news publisher
-The Atlantic,Legacy Media,theatlantic.com,The Atlantic; Atlantic,Established magazine/news publisher
-The Conversation,Digital Native,theconversation.com,The Conversation,Online-first academic news/commentary publisher
-The Guardian,Legacy Media,theguardian.com,The Guardian; Guardian,Established newspaper/news publisher
-The Hill,Digital Native,thehill.com,The Hill,Digital-focused political news publisher
-International Institute for Strategic Studies,Institutional / Government,iiss.org,The International Institute for Strategic Studies; International Institute for Strategic Studies; IISS,Research institute rather than a news publisher
-The New York Times,Legacy Media,nytimes.com,The New York Times; New York Times; NYT,Established newspaper/news publisher
-The Washington Post,Legacy Media,washingtonpost.com,The Washington Post; Washington Post; WaPo,Established newspaper/news publisher
-The White House,Institutional / Government,whitehouse.gov,The White House (.gov); The White House; White House,Government source
-Verdict (Justia),Digital Native,verdict.justia.com,Verdict | Legal Analysis and Commentary from Justia; Verdict; Justia Verdict,"Online legal analysis/commentary site, not a conventional newsroom"
+canonical_name,source_type,canonical_domain,aliases,classification_basis,review_status
+ANSA,Legacy Media,ansa.it,ANSA; Agenzia ANSA; www.ansa.it,Existing catalogue choice: traditional news agency,
+Il Post,Digital Native,ilpost.it,Il Post; ilpost.it; www.ilpost.it,Existing catalogue choice: online-first publisher,
+YouTube,Creator & Community,youtube.com,YouTube; youtube.com; youtu.be,Existing catalogue choice: platform hosting creators and communities,
+ABC News,Legacy Media,abcnews.go.com,"ABC News - Breaking News, Latest News and Videos; ABC News; ABCNews",Established broadcaster/news publisher,
+Al Jazeera,Legacy Media,aljazeera.com,Al Jazeera; Al Jazeera English,Established international broadcaster/news publisher,
+Axios,Digital Native,axios.com,Axios,Online-first publisher,
+BBC,Legacy Media,bbc.com,BBC; BBC News,Established public broadcaster/news publisher,
+Bloomberg,Legacy Media,bloomberg.com,Bloomberg.com; Bloomberg,Established financial news publisher,
+CBS News,Legacy Media,cbsnews.com,CBS News; CBS,Established broadcaster/news publisher,
+CNBC,Legacy Media,cnbc.com,CNBC,Established broadcaster/news publisher,
+CNN,Legacy Media,cnn.com,CNN,Established broadcaster/news publisher,
+CSIS,Institutional / Government,csis.org,CSIS | Center for Strategic and International Studies; CSIS; Center for Strategic and International Studies,Think tank/institution rather than a news publisher,
+Department of Transportation,Institutional / Government,transportation.gov,Department of Transportation (.gov); U.S. Department of Transportation; USDOT,Government department/source,
+Financial Times,Legacy Media,ft.com,Financial Times; FT,Established newspaper/news publisher,
+Fox News,Legacy Media,foxnews.com,Fox News,Established broadcaster/news publisher,
+Government Executive,Digital Native,govexec.com,Government Executive; GovExec,Specialist online news publisher,
+Los Angeles Times,Legacy Media,latimes.com,Los Angeles Times; LA Times; L.A. Times,Established newspaper/news publisher,
+Mother Jones,Legacy Media,motherjones.com,Mother Jones,Established magazine/news publisher,
+NBC News,Legacy Media,nbcnews.com,NBC News; NBC,Established broadcaster/news publisher,
+NPR,Legacy Media,npr.org,NPR; National Public Radio,Established public radio/news publisher,
+PBS,Legacy Media,pbs.org,PBS; Public Broadcasting Service,Established public broadcaster/news publisher,
+Politico,Digital Native,politico.com,Politico; POLITICO,Online-first political news publisher,
+ProPublica,Digital Native,propublica.org,ProPublica; Pro Publica,Online-first investigative newsroom,
+Reuters,Legacy Media,reuters.com,Reuters,Established international news agency,
+Semafor,Digital Native,semafor.com,Semafor,Online-first news publisher,
+The Atlantic,Legacy Media,theatlantic.com,The Atlantic; Atlantic,Established magazine/news publisher,
+The Conversation,Digital Native,theconversation.com,The Conversation,Online-first academic news/commentary publisher,
+The Guardian,Legacy Media,theguardian.com,The Guardian; Guardian,Established newspaper/news publisher,
+The Hill,Digital Native,thehill.com,The Hill,Digital-focused political news publisher,
+International Institute for Strategic Studies,Institutional / Government,iiss.org,The International Institute for Strategic Studies; International Institute for Strategic Studies; IISS,Research institute rather than a news publisher,
+The New York Times,Legacy Media,nytimes.com,The New York Times; New York Times; NYT,Established newspaper/news publisher,
+The Washington Post,Legacy Media,washingtonpost.com,The Washington Post; Washington Post; WaPo,Established newspaper/news publisher,
+The White House,Institutional / Government,whitehouse.gov,The White House (.gov); The White House; White House,Government source,
+Verdict (Justia),Digital Native,verdict.justia.com,Verdict | Legal Analysis and Commentary from Justia; Verdict; Justia Verdict,"Online legal analysis/commentary site, not a conventional newsroom",
+,
+										75 Text ANSA,Legacy Media,ansa.it,ANSA; Agenzia ANSA; www.ansa.it,Existing catalogue choice: traditional news agency,
+										76 Text Il Post,Digital Native,ilpost.it,Il Post; ilpost.it; www.ilpost.it,Existing catalogue choice: online-first publisher,
+										77 Text YouTube,Creator & Community,youtube.com,YouTube; youtube.com; youtu.be,Existing catalogue choice: platform hosting creators and communities,
+										78 Text ABC News,Legacy Media,abcnews.go.com,"ABC News - Breaking News, Latest News and Videos; ABC News; ABCNews",Established broadcaster/news publisher,
+										79 Text Al Jazeera,Legacy Media,aljazeera.com,Al Jazeera; Al Jazeera English,Established international broadcaster/news publisher,
+										80 Text Axios,Digital Native,axios.com,Axios,Online-first publisher,
+										81 Text BBC,Legacy Media,bbc.com,BBC; BBC News,Established public broadcaster/news publisher,
+										82 Text Bloomberg,Legacy Media,bloomberg.com,Bloomberg.com; Bloomberg,Established financial news publisher,
+										83 Text CBS News,Legacy Media,cbsnews.com,CBS News; CBS,Established broadcaster/news publisher,
+										84 Text CNBC,Legacy Media,cnbc.com,CNBC,Established broadcaster/news publisher,
+										85 Text CNN,Legacy Media,cnn.com,CNN,Established broadcaster/news publisher,
+										86 Text CSIS,Institutional / Government,csis.org,CSIS | Center for Strategic and International Studies; CSIS; Center for Strategic and International Studies,Think tank/institution rather than a news publisher,
+										87 Text Department of Transportation,Institutional / Government,transportation.gov,Department of Transportation (.gov); U.S. Department of Transportation; USDOT,Government department/source,
+										88 Text Financial Times,Legacy Media,ft.com,Financial Times; FT,Established newspaper/news publisher,
+										89 Text Fox News,Legacy Media,foxnews.com,Fox News,Established broadcaster/news publisher,
+										90 Text Government Executive,Digital Native,govexec.com,Government Executive; GovExec,Specialist online news publisher,
+										91 Text Los Angeles Times,Legacy Media,latimes.com,Los Angeles Times; LA Times; L.A. Times,Established newspaper/news publisher,
+										92 Text Mother Jones,Legacy Media,motherjones.com,Mother Jones,Established magazine/news publisher,
+										93 Text NBC News,Legacy Media,nbcnews.com,NBC News; NBC,Established broadcaster/news publisher,
+										94 Text NPR,Legacy Media,npr.org,NPR; National Public Radio,Established public radio/news publisher,
+										95 Text PBS,Legacy Media,pbs.org,PBS; Public Broadcasting Service,Established public broadcaster/news publisher,
+										96 Text Politico,Digital Native,politico.com,Politico; POLITICO,Online-first political news publisher,
+										97 Text ProPublica,Digital Native,propublica.org,ProPublica; Pro Publica,Online-first investigative newsroom,
+										98 Text Reuters,Legacy Media,reuters.com,Reuters,Established international news agency,
+										99 Text Semafor,Digital Native,semafor.com,Semafor,Online-first news publisher,
+										100 Text The Atlantic,Legacy Media,theatlantic.com,The Atlantic; Atlantic,Established magazine/news publisher,
+										101 Text The Conversation,Digital Native,theconversation.com,The Conversation,Online-first academic news/commentary publisher,
+										102 Text The Guardian,Legacy Media,theguardian.com,The Guardian; Guardian,Established newspaper/news publisher,
+										103 Text The Hill,Digital Native,thehill.com,The Hill,Digital-focused political news publisher,
+										104 Text International Institute for Strategic Studies,Institutional / Government,iiss.org,The International Institute for Strategic Studies; International Institute for Strategic Studies; IISS,Research institute rather than a news publisher,
+										105 Text The New York Times,Legacy Media,nytimes.com,The New York Times; New York Times; NYT,Established newspaper/news publisher,
+										106 Text The Washington Post,Legacy Media,washingtonpost.com,The Washington Post; Washington Post; WaPo,Established newspaper/news publisher,
+										107 Text The White House,Institutional / Government,whitehouse.gov,The White House (.gov); The White House; White House,Government source,
+										108 Text Verdict (Justia),Digital Native,verdict.justia.com,Verdict | Legal Analysis and Commentary from Justia; Verdict; Justia Verdict,"Online legal analysis/commentary site, not a conventional newsroom",
+								109 container,
+									110 text Use  Control + Shift + m  to toggle the  tab  key moving focus. Alternatively, use  esc  then  tab  to move to the next interactive element on the page.,
+		111 container,
+			112 Einblendmenü Tab-Suche,
+			113 Titelgruppe,
+				114 Titel (settable, boolean) Value: off, column-news/media_classifier/domain.py at cn-1-domain-normalization · vizzz40/column-news – Arbeitsspeichernutzung – 153 MB,
+					115 Taste Schließen,
+				116 Titel (settable, boolean) Column News - Backlog - Jira – Arbeitsspeichernutzung – 388 MB, Value: off,
+					117 Taste Schließen,
+				118 Titel (selected, settable, boolean) Value: on, Editing column-news/data/Column News Source Catalogue - Expanded Draft.csv at main · vizzz40/column-news – Arbeitsspeichernutzung – 178 MB,
+					119 Taste Schließen,
+				120 Titel (settable, boolean) Trip Recommendations Europe – Arbeitsspeichernutzung – 696 MB, Value: off,
+					121 Taste Schließen,
+				122 Titel (settable, boolean) Value: off, Invitation: Column News project - online call @ Mon 30 Nov 2026 5pm - 6pm (CET) (907843@stud.unive.it) - 907843@stud.unive.it - Università Ca’ Foscari Mail – Arbeitsspeichernutzung – 605 MB,
+					123 Taste Schließen,
+				124 Titel (settable, boolean) Google Meet, Value: off,
+					125 Taste Schließen,
+				126 Titel (settable, boolean) Booking.com: Hotels in Barcelona. Buchen Sie jetzt Ihr Hotel!, Value: off,
+					127 Taste Schließen,
+				128 Titel (settable, boolean) Hostal Alogar, Barcelona (aktualisierte Preise für 2027) – Arbeitsspeichernutzung – 282 MB, Value: off,
+					129 Taste Schließen,
+				130 Titel (settable, boolean) Neuer Tab – Arbeitsspeichernutzung – 138 MB, Value: off,
+					131 Taste Schließen,
+				132 Titel (settable, boolean) Lara Ince | LinkedIn, Value: off,
+					133 Taste Schließen,
+				134 Titel (settable, boolean) Neuer Tab – Arbeitsspeichernutzung – 68,6 MB, Value: off,
+					135 Taste Schließen,
+			136 Taste Neuer Tab,
+		137 container,
+			138 Symbolleiste,
+				139 Taste Zurück,
+				140 Taste (disabled) Vorwärts,
+				141 Taste Neu laden,
+				142 container,
+					143 Einblendmenü Website-Informationen anzeigen,
+					144 Textfeld (settable) Adress- und Suchleiste, Placeholder: Google fragen oder URL eingeben, Value: github.com/vizzz40/column-news/edit/main/data/Column%20News%20Source%20Catalogue%20-%20Expanded%20Draft.csv,
+					145 Taste GitHub installieren,
+					146 Taste Lesezeichen für diesen Tab erstellen,
+				147 Taste Lara,
+				148 Einblendmenü Neue Chrome-Version verfügbar,
+	149 container,
+		150 Schließen-Taste,
+		151 Taste zum Zoomen,
+152 menu bar,
+	153 Chrome,
+	154 Datei,
+	155 Bearbeiten,
+	156 Darstellung,
+	157 Verlauf,
+	158 Lesezeichen,
+	159 Profile,
+	160 Tab,
+	161 Fenster,
+	162 Hilfe,
+,
+The focused UI element is 56 Button Commit changes..,

@@ -1,0 +1,6 @@
+[
+  {"title": "Sample BBC headline", "source": "BBC", "url": "https://news.google.com/rss/articles/fixture-bbc"},
+  {"title": "Sample Politico headline", "source": "Politico", "url": "https://news.google.com/rss/articles/fixture-politico"},
+  {"title": "Sample creator headline", "source": "YouTube", "url": "https://youtu.be/fixture"},
+  {"title": "Sample unlisted headline", "source": "Unlisted Outlet", "url": "https://example.org/fixture"}
+]

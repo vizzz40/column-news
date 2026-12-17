@@ -45,8 +45,8 @@ def load_catalogue(connection: sqlite3.Connection, csv_path: str | Path) -> int:
 
     Website-like values in the aliases cell become domain keys. Other values
     become publisher-name aliases. Institutional/government rows are kept in
-    SQLite, but currently classify as Unknown because the slide taxonomy lists
-    only three categories; this remains a team decision for Sprint 3.
+    SQLite, but classify as Unknown because the project output uses three
+    publisher categories.
     """
     create_tables(connection)
     path = Path(csv_path)

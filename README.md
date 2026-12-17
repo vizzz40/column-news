@@ -5,7 +5,7 @@ Source classification for UNFAKE. CT0671 Software Engineering, Ca’ Foscari.
 
 This offline prototype labels a source as `Legacy Media`, `Digital Native`, `Creator & Community`, or `Unknown`. It checks the article URL's normalized domain first, then tries the publisher name and aliases. Google News URLs use the publisher-name fallback.
 
-The CSV contains `Institutional / Government` entries too. The Sprint 2 slides leave whether these should be a separate category for a later team decision, so this version returns `Unknown` for them.
+`Institutional / Government` entries stay in the supplied catalogue, but the classifier returns `Unknown` for them. This keeps the output within the three publisher categories used by the project.
 
 ### Install
 

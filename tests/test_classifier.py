@@ -54,7 +54,7 @@ class ClassifierTests(unittest.TestCase):
     def test_malformed_url_and_unknown_alias_do_not_crash(self):
         self.assertEqual(classify_source(self.connection, "http://", "Not in catalogue"), "Unknown")
 
-    def test_institutional_source_is_unknown_pending_team_decision(self):
+    def test_institutional_source_returns_unknown(self):
         self.assertEqual(classify_source(self.connection, "https://www.whitehouse.gov/briefing-room", "The White House"), "Unknown")
 
     def test_unexpired_cache_reuses_previous_result(self):

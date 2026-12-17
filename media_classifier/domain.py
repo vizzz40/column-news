@@ -1,4 +1,5 @@
 """Normalize article URLs to the domain keys used by the source catalogue."""
+from __future__ import annotations
 
 import re
 from urllib.parse import urlsplit

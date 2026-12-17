@@ -7,8 +7,6 @@ from urllib.parse import urlsplit
 import idna
 import tldextract
 
-import pandas as pd
-df = pd.read_csv('Catalogue.csv')
 
 _SCHEME = re.compile(r'^[a-zA-Z][a-zA-Z0-9+.-]*://')
 _CONTROL_CHARACTER = re.compile(r'[\x00-\x1f\x7f]')
